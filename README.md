@@ -1,6 +1,8 @@
 # Desafio 3 · Playlist de música ★★
 
-**Grupo:** _(nomes)_
+**Grupo:** Neily, Alsácia e Hilcar
+
+**Desafio escolhido:** Desafio 3 · Playlist de música (lista ligada)
 
 ## Como executar
 
