@@ -1,0 +1,7 @@
+{
+  "name": "desafio3-playlist",
+  "version": "1.0.0",
+  "main": "playlist.js",
+  "scripts": { "start": "node playlist.js" },
+  "dependencies": { "prompt-sync": "^4.2.0" }
+}
