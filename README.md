@@ -16,6 +16,13 @@ node playlist.js
   (no início volta à última).
 
 ## Caixas e setas
+
+Desenho do caderno (antes e depois de remover a Song B):
+
+<img src="desenho.jpg" alt="Desenho das caixas e setas da playlist, antes e depois de remover a Song B" width="450">
+
+O mesmo desenho em texto:
+
 ```
 cabeca                atual
   │                     │
